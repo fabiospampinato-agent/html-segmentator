@@ -290,7 +290,7 @@ function parseBeforeOpenTag() {
     emitToken(TokenKind.OpenTag, State.InShortComment);
   } else {
     // <>
-    // any other chars covert to normal state
+    // any other chars convert to normal state
     state = State.Literal;
   }
 }
